@@ -1,0 +1,1 @@
+-np.mean(output * np.log(predicted_value + 1e-9) + (1-ouput) + np.log(1 -predicted_value ))
